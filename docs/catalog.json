@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "version": "2026.11.26",
-  "updated_at": "2026-11-26",
+  "version": "2026.11.29",
+  "updated_at": "2026-11-29",
   "repository": "https://github.com/manishiitg/free-agent-tools",
   "freshness_days": 30,
   "categories": [
@@ -1637,36 +1637,46 @@
       "api_access": true,
       "offer": {
         "kind": "recurring",
-        "summary": "Free plan includes API access; endpoint allowance varies",
+        "summary": "10,000 API credits per month on Free",
         "conditions": [
-          "Free API access has model- and endpoint-specific monthly allowances. API pricing uses characters, minutes or generations; a single advertised credit number is not a universal request allowance.",
-          "Free-plan generated content is for non-commercial use and requires attribution when published. Paid commercial rights do not apply retroactively to content created on Free.",
-          "Billing documentation assigns new accounts to Free. A free-plan credit-card requirement is not stated in the reviewed pages."
+          "No payment card required to sign up. Free API access uses a monthly credit allowance; the number of characters, audio minutes or generations varies by model and endpoint.",
+          "Voice Library voices cannot be used through the API on Free. Free-plan generated content is for non-commercial use and requires attribution when published; commercial rights do not apply retroactively to content created on Free.",
+          "The official hosted MCP server uses OAuth to connect a workspace; generations consume that workspace’s credits and remain subject to plan and feature eligibility."
         ]
       },
       "sources": [
         {
           "url": "https://elevenlabs.io/pricing/api",
           "type": "official",
-          "purpose": "pricing and eligibility"
+          "purpose": "Free API model allowances and Voice Library limitation"
+        },
+        {
+          "url": "https://join.elevenlabs.io/api/developer-api",
+          "type": "official",
+          "purpose": "monthly API credits and card-free signup"
         },
         {
           "url": "https://elevenlabs.io/docs/overview/administration/billing",
           "type": "official",
-          "purpose": "monthly allowances and free-plan commercial restrictions"
+          "purpose": "monthly credit allowance and free-plan commercial restrictions"
         },
         {
-          "url": "https://help.elevenlabs.io/hc/en-us/articles/13313564601361-Can-I-publish-the-content-I-generate-on-the-platform",
+          "url": "https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform",
           "type": "official",
           "purpose": "commercial rights and attribution"
+        },
+        {
+          "url": "https://elevenlabs.io/docs/eleven-api/resources/mcp-server",
+          "type": "official",
+          "purpose": "hosted MCP setup, OAuth and credit usage"
         }
       ],
-      "last_verified": "2026-10-23",
-      "last_reviewed": "2026-10-23",
+      "last_verified": "2026-11-29",
+      "last_reviewed": "2026-11-29",
       "status": "verified",
       "mcp": {
-        "support": "unknown",
-        "setup_url": null,
+        "support": "official",
+        "setup_url": "https://elevenlabs.io/docs/eleven-api/resources/mcp-server",
         "agentworks_connector": null
       }
     },

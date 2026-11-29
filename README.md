@@ -83,7 +83,7 @@ CI validates the schema, generated artifacts, browser behavior and real stdio MC
 
 ## Catalog
 
-113 providers across 25 categories. Snapshot: 2026-11-26. 108 offers reviewed against official evidence; 5 need further confirmation. Review dates below do not update themselves.
+113 providers across 25 categories. Snapshot: 2026-11-29. 108 offers reviewed against official evidence; 5 need further confirmation. Review dates below do not update themselves.
 
 ### Search & research
 
@@ -161,7 +161,7 @@ CI validates the schema, generated artifacts, browser behavior and real stdio MC
 | [AssemblyAI](https://support.assemblyai.com/articles/5370767329-can-i-sign-up-for-free) | trial | $50 trial credits | Verified 2026-10-29 |
 | [Cartesia](https://www.cartesia.ai/pricing) | recurring | 20,000 model credits per month plus $1 monthly agent allowance | Verified 2026-10-26 |
 | [Deepgram](https://deepgram.com/pricing) | trial | $200 starting credit; provider says it does not expire | Verified 2026-11-14 |
-| [ElevenLabs](https://elevenlabs.io/pricing/api) | recurring | Free plan includes API access; endpoint allowance varies | Verified 2026-10-23 |
+| [ElevenLabs](https://elevenlabs.io/pricing/api) | recurring | 10,000 API credits per month on Free | Verified 2026-11-29 |
 | [Gemini API](https://ai.google.dev/gemini-api/docs/pricing) | recurring | Free tier for selected models with usage limits | Verified 2026-10-26 |
 | [Speechmatics](https://www.speechmatics.com/pricing) | trial | $100 starting transcription credits | Verified 2026-11-02 |
 | [Twilio](https://www.twilio.com/docs/usage/trials) | trial | 30-day trial: 100 SMS, 100 WhatsApp messages, 75 voice minutes and 3,000 emails | Verified 2026-10-26 |
