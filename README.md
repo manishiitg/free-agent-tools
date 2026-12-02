@@ -83,7 +83,7 @@ CI validates the schema, generated artifacts, browser behavior and real stdio MC
 
 ## Catalog
 
-113 providers across 25 categories. Snapshot: 2026-11-29. 108 offers reviewed against official evidence; 5 need further confirmation. Review dates below do not update themselves.
+113 providers across 25 categories. Snapshot: 2026-12-02. 108 offers reviewed against official evidence; 5 need further confirmation. Review dates below do not update themselves.
 
 ### Search & research
 

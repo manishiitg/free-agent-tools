@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "version": "2026.11.29",
-  "updated_at": "2026-11-29",
+  "version": "2026.12.02",
+  "updated_at": "2026-12-02",
   "repository": "https://github.com/manishiitg/free-agent-tools",
   "freshness_days": 30,
   "categories": [
@@ -2280,8 +2280,9 @@
         "kind": "unconfirmed",
         "summary": "5,000 credits included with a free account; free-plan renewal period unclear",
         "conditions": [
-          "Free allowance covers browsers, sandboxes, web APIs and agents, with 1 concurrent session and 7-day data retention.",
-          "The pricing FAQ describes plan-renewal resets but does not identify a renewal period for Free. Upgrade is required when its credits run out; no recurring monthly allowance is assumed."
+          "Free allowance covers browsers, sandboxes, web APIs and agents, with 1 concurrent session and 7-day data retention. At base rates 5,000 credits cover up to 50 browser hours or 5,000 fetched pages; proxy traffic and optional features can add charges.",
+          "The pricing FAQ describes plan-renewal resets but does not identify a renewal period for Free. Upgrade is required when its credits run out; no recurring monthly allowance is assumed. The card requirement is not stated for Free.",
+          "The official local MCP server uses a Hyperbrowser API key and invokes its cloud APIs; usage counts against the account allowance."
         ]
       },
       "sources": [
@@ -2289,14 +2290,19 @@
           "url": "https://www.hyperbrowser.ai/pricing",
           "type": "official",
           "purpose": "pricing and eligibility"
+        },
+        {
+          "url": "https://www.hyperbrowser.ai/blog/introducing-hyperbrowser-mcp-server",
+          "type": "official",
+          "purpose": "official MCP server setup and API key"
         }
       ],
       "last_verified": null,
-      "last_reviewed": "2026-11-05",
+      "last_reviewed": "2026-12-02",
       "status": "needs_review",
       "mcp": {
-        "support": "unknown",
-        "setup_url": null,
+        "support": "official",
+        "setup_url": "https://www.hyperbrowser.ai/blog/introducing-hyperbrowser-mcp-server",
         "agentworks_connector": null
       }
     },
