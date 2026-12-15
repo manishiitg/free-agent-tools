@@ -83,7 +83,7 @@ CI validates the schema, generated artifacts, browser behavior and real stdio MC
 
 ## Catalog
 
-113 providers across 25 categories. Snapshot: 2026-12-02. 108 offers reviewed against official evidence; 5 need further confirmation. Review dates below do not update themselves.
+114 providers across 25 categories. Snapshot: 2026-12-15. 109 offers reviewed against official evidence; 5 need further confirmation. Review dates below do not update themselves.
 
 ### Search & research
 
@@ -297,6 +297,7 @@ CI validates the schema, generated artifacts, browser behavior and real stdio MC
 |---|---|---|---|
 | [Alpha Vantage](https://www.alphavantage.co/support/) | recurring | 25 requests per day for most datasets | Verified 2026-10-26 |
 | [Frankfurter](https://frankfurter.dev/) | recurring | Free public currency reference-rate API and official MCP, without an API key | Verified 2026-11-17 |
+| [TronixRent Resource Quotes](https://tronix.rent/v1/dashboard) | recurring | Free public pricing snapshots via GET /v1/dashboard without an API key | Verified 2026-12-15 |
 
 ### Object storage
 
